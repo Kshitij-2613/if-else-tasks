@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <h1>Max Between 3No.</h1>
+
+    <label for="">Num1</label>
+    <input type="number" name="" id="num1">
+
+    <label for="">Num2</label>
+    <input type="number" name="" id="num2">
+
+    <label for="">Num3</label>
+    <input type="number" name="" id="num3">
+    <br><br>
+
+    <button onclick="max()">Maximum No.is</button>
+    <br>
+    <h3>Output</h3>
+     <h3 id="op">*****</h3>
+
+    <script>
+
+        function max(){
+
+            let n1 = parseInt(document.getElementById("num1").value);
+            let n2 = Number(document.getElementById("num2").value);
+            let n3 = Number(document.getElementById("num3").value);
+
+            if(n1 > n2 && n1 > n3){
+
+                document.getElementById("op").innerHTML = n1 + " num1 is maximum";
+
+            }else if(n2 > n1 && n2 > n3){
+
+                document.getElementById("op").innerHTML = n2 + " num2 is maximum";
+            }else{
+
+                document.getElementById("op").innerHTML = n3 + " num3 is maximum";
+            }
+        }
+
+
+
+
+    </script>
+ 
+</body>
+</html>

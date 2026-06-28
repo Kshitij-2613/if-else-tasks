@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+     <h1>Vote Or Not</h1>
+
+    <label for="">Enter Age</label>
+    <input type="number" id="age">
+    <br>
+
+    <button onclick="age()">Check Vote Or Not</button>
+    <br>
+
+    <h3 >Output</h3>
+    <h3 id="op">****</h3>
+    
+    <script>
+
+        function age(){
+
+            let a = Number(document.getElementById("age").value);
+
+            if(a >= 18){
+
+                document.getElementById("op").innerHTML = "Can vote";
+
+            }else{
+
+                document.getElementById("op").innerHTML = "Can not vote";
+
+
+            }
+        
+        }
+     </script>
+</body>
+</html>

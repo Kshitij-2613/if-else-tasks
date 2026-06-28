@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+     <h1>+ve Or -ve</h1>
+
+    <label for="">Enter Number</label>
+    <input type="number" id="num">
+    <br>
+
+    <button onclick="num()">Check +ve Or -ve</button>
+    <br>
+
+    <h3 >Output</h3>
+    <h3 id="op">****</h3>
+    
+    <script>
+
+        function num(){
+
+            let a = Number(document.getElementById("num").value);
+
+            if(a > 0){
+
+                document.getElementById("op").innerHTML = "Positive";
+
+            }else{
+
+                document.getElementById("op").innerHTML = "Negative";
+
+
+            }
+        
+        }
+     </script>
+</body>
+</html>
